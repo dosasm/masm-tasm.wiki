@@ -1,0 +1,44 @@
+# 使用DOSBox可以做的事
+
+## 写代码
+
+这里收集了一些有趣的汇编代码，供参考使用。欢迎大家参与编辑整理
+
+### TASM
+
+注意请使用TASM进行编译，MASM似乎无法通过。我是使用VSCode加上[MASM/TASM](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 插件运行的这些代码的
+
+|名称和链接|描述|TASM是否通过|
+|---|----|---|
+|[asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:|
+|[ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:|
+|[snake](https://github.com/bengabay11/snake)|贪吃蛇 上下左右键控制方向 好像是w开始|:heavy_check_mark:|
+|[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:(会警告，但是完全可玩)|
+|[TASM-8086-Lab-Codes](https://github.com/shb9019/TASM-8086-Lab-Codes)|TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy|:heavy_check_mark:|
+|[dos-virus](https://github.com/johangardhage/dos-virus)|好像是一个病毒，不敢试|  |
+|[file-manager-assembly-tasm](https://github.com/pishangujeniya/file-manager-assembly-tasm)|文件系统|:heavy_check_mark:（TASM通过但是有警告信息）|
+
+### MASM
+
+可能由于版本的原因这里的MASM代码基本都可以使用TASM
+
+|名称和链接|简介|MASM|TASM|
+|----|----|----|---|
+|[snake_assembly](https://github.com/ymizrachi5/snake_assembly)|贪吃蛇小游戏| :heavy_check_mark: |:heavy_check_mark:|
+|[CAs-Exam/8086_code](https://github.com/SandroSartoni/CAs-Exam/tree/master/8086_code)|应该是他们考试的题目| 注1                |:heavy_check_mark:|
+|[ziceck/ASM](https://github.com/ziceck/ASM)|简单数学运算、字符处理的几个小程序| :heavy_check_mark: |:heavy_check_mark:|
+|[masm/8086](https://github.com/wangzimei/masm/tree/master/8086)|好像是学王爽汇编的代码（我没看懂）|||
+
+- 注1：CAs-Exam/8086_code标注的是可以用ml.exe（微软后来将masm和link合并了） 编译，按照他的教程很快就完成编译了，不知道为什么使用masm-code编译不了
+
+### NASM
+
+- 贪吃蛇<https://github.com/OmegaZhou/Snake_asm>
+
+## dosbox资源站点
+
+- <https://winworldpc.com/>一个旧系统旧软件的博物馆，它还附带一些其他资源站点[目录](https://winworldpc.com/links)
+
+## Play games玩游戏
+
+[play games](playgame)

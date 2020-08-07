@@ -35,6 +35,12 @@
 
 - 贪吃蛇<https://github.com/OmegaZhou/Snake_asm>
 
+## 课程学习中的一些代码
+
+### 微机原理与接口技术
+
+
+
 ## dosbox资源站点
 
 - <https://winworldpc.com/>一个旧系统旧软件的博物馆，它还附带一些其他资源站点[目录](https://winworldpc.com/links)

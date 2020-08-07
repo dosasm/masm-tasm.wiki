@@ -11,3 +11,7 @@
 ## MASM:  Microsoft Macro Assembler
 
 [masm32中提供的历史](http://www.masm32.com/history.htm)
+
+## DOS历史
+
+来自[dosbox-x/wiki](https://github.com/joncampbell123/dosbox-x/wiki/Guide%3ADOS-Installation-in-DOSBox%E2%80%90X#dos-version-highlights)

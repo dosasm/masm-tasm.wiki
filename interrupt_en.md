@@ -1,6 +1,72 @@
 # INT xxH
 
-
+- [INT xxH](#int-xxh)
+  - [INT 10H](#int-10h)
+    - [00H(10H)](#00h10h)
+    - [01H(10H)](#01h10h)
+    - [02H(10H)](#02h10h)
+    - [03H(10H)](#03h10h)
+    - [05H(10H)](#05h10h)
+    - [06H(10H)](#06h10h)
+    - [07H(10H)](#07h10h)
+    - [08H(10H)](#08h10h)
+    - [09H(10H)](#09h10h)
+    - [0AH(10H)](#0ah10h)
+    - [0CH(10H)](#0ch10h)
+    - [0DH(10H)](#0dh10h)
+    - [0EH(10H)](#0eh10h)
+    - [13H(10H)](#13h10h)
+    - [1003H(10H)](#1003h10h)
+      - [bit color table](#bit-color-table)
+  - [INT 11H](#int-11h)
+  - [INT 12H](#int-12h)
+  - [INT 13H](#int-13h)
+    - [00H(13H)](#00h13h)
+    - [02H(13H)](#02h13h)
+    - [03H(13H)](#03h13h)
+  - [INT 15H](#int-15h)
+    - [86H(15H)](#86h15h)
+  - [INT 16H](#int-16h)
+    - [00H(16H)](#00h16h)
+    - [01H(16H)](#01h16h)
+  - [INT 19H](#int-19h)
+  - [INT 1AH](#int-1ah)
+    - [AH(1AH)](#ah1ah)
+  - [INT 20H](#int-20h)
+  - [INT 21H](#int-21h)
+    - [01H(21H)](#01h21h)
+    - [02H(21H)](#02h21h)
+    - [05H(21H)](#05h21h)
+    - [06H(21H)](#06h21h)
+    - [07H(21H)](#07h21h)
+    - [09H(21H)](#09h21h)
+    - [0AH(21H)](#0ah21h)
+    - [0BH(21H)](#0bh21h)
+    - [0CH(21H)](#0ch21h)
+    - [0EH(21H))](#0eh21h)
+    - [19H(21H)](#19h21h)
+    - [25H(21H)](#25h21h)
+    - [2AH(21H)](#2ah21h)
+    - [2CH(21H)](#2ch21h)
+    - [35H(21H)](#35h21h)
+    - [39H(21H)](#39h21h)
+    - [3AH(21H)](#3ah21h)
+    - [3BH(21H)](#3bh21h)
+    - [3CH(21H)](#3ch21h)
+    - [3DH(21H)](#3dh21h)
+    - [3EH(21H)](#3eh21h)
+    - [3FH(21H)](#3fh21h)
+    - [40H(21H)](#40h21h)
+    - [41H(21H)](#41h21h)
+    - [42H(21H)](#42h21h)
+    - [47H(21H)](#47h21h)
+    - [4CH(21H)](#4ch21h)
+    - [56H(21H)](#56h21h)
+  - [INT 33H](#int-33h)
+    - [0000H(33H)](#0000h33h)
+    - [000AH(33H)](#000ah33h)
+    - [0002H(33H)](#0002h33h)
+    - [0003H(33H)](#0003h33h)
 <!-- The list of all interrupts that are currently supported by the 8086 assembler emulator.
 These interrupts should be compatible will IBM PC and all generations of x86, original Intel 8086 and AMD compatible microprocessors, however Windows XP may overwrite some of the original interrupts. -->
 
@@ -25,7 +91,7 @@ example:
  int 10h
 ```
 
-## 01H(10H)
+### 01H(10H)
 
 INT 10h / AH = 01h - set text-mode cursor shape.
 
@@ -315,7 +381,7 @@ INT 12h - get memory size.
 
 Floppy drives are emulated using FLOPPY_0(..3) files.
 
-## INT13H
+## INT 13H
 
 ### 00H(13H)
 
@@ -344,6 +410,8 @@ INT 13h / AH = 03h - write disk sectors.
 
 Note: each sector has 512 bytes.
 
+## INT 15H
+
 ### 86H(15H)
 
 INT 15h / AH = 86h - BIOS wait function.
@@ -358,6 +426,8 @@ INT 15h / AH = 86h - BIOS wait function.
 
 the resolution of the wait period is 977 microseconds on many systems (1 million microseconds - 1 second).
 Windows XP does not support this interrupt (always sets CF=1).
+
+## INT 16H
 
 ### 00H(16H)
 
@@ -386,6 +456,8 @@ INT 16h / AH = 01h - check for keystroke in the keyboard buffer.
 INT 19h - system reboot.
 
 Usually, the BIOS will try to read sector 1, head 0, track 0 from drive A: to 0000h:7C00h. The emulator just stops the execution, to boot from floppy drive select from the menu: 'virtual drive' -> 'boot from floppy'
+
+## INT 1AH
 
 ### AH(1AH)
 

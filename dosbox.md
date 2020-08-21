@@ -8,24 +8,28 @@
 
 ### TASM/MASM
 
-注意请使用TASM进行编译，MASM似乎无法通过。
-
 |名称和链接|描述|TASM是否通过|MASM是否通过|
 |---|----|---|--|
-|[asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
-|[ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
-|[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:(会警告，但是完全可玩)||
-|[Pocman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏|:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/next/CHANGELOG.md#021)||
+|:star:[asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
+|:star:[ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
+|:star:[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:||
+|:star:[Pacman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏|:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/next/CHANGELOG.md#021)||
 |[snake](https://github.com/bengabay11/snake)|贪吃蛇 上下左右键控制方向 好像是w开始|:heavy_check_mark:||
 |[TASM-8086-Lab-Codes](https://github.com/shb9019/TASM-8086-Lab-Codes)|TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy|:heavy_check_mark:||
 |[dos-virus](https://github.com/johangardhage/dos-virus)|好像是一个病毒，不敢试|  ||
-|[file-manager-assembly-tasm](https://github.com/pishangujeniya/file-manager-assembly-tasm)|文件系统|:heavy_check_mark:（TASM通过但是有警告信息）||
+|[file-manager-assembly-tasm](https://github.com/pishangujeniya/file-manager-assembly-tasm)|文件系统|:heavy_check_mark:||
 |[snake_assembly](https://github.com/ymizrachi5/snake_assembly)|贪吃蛇小游戏| :heavy_check_mark: |:heavy_check_mark:|
 |[CAs-Exam/8086_code](https://github.com/SandroSartoni/CAs-Exam/tree/master/8086_code)|应该是他们考试的题目| 注1                |:heavy_check_mark:|
 |[ziceck/ASM](https://github.com/ziceck/ASM)|简单数学运算、字符处理的几个小程序| :heavy_check_mark: |:heavy_check_mark:|
 |[masm/8086](https://github.com/wangzimei/masm/tree/master/8086)|好像是学王爽汇编的代码（我没看懂）|||
 
 - 注1：CAs-Exam/8086_code标注的是可以用ml.exe（微软后来将masm和link合并了） 编译，按照他的教程很快就完成编译了，不知道为什么使用masm-code编译不了
+
+我使用的工具如下
+
+|file|masm.exe|link.exe|debug.exe|tasm.exe|tlink.exe|td.exe|
+|---|----------|----------|----------|---------|----------|------|
+|version|5.00|3.60|---|4.1|7.1.30.1|--|
 
 ### NASM
 

@@ -24,9 +24,11 @@
 ## 常用的16位系统模拟软件
 
 1. [dosbox](www.dosbox.com):主要面向游戏
+   1. [dosbox-x](https://github.com/joncampbell123/dosbox-x):dosbox衍生品
+   2. [dosbox-staging](https://dosbox-staging.github.io/):dosbox衍生品
 2. Wengier Wu's [vdosplus](http://www.vdosplus.org/)：似乎是面向商用
 3. Jos Schaars' [vdos](http://vdos.info/)
-4. [msdos player](http://takeda-toshiya.my.coocan.jp/msdos/index.html):日本人开发的在终端中运行模拟环境
+4. [msdos player](http://takeda-toshiya.my.coocan.jp/msdos/index.html):在终端中运行模拟环境
 
 ## 参考链接
 

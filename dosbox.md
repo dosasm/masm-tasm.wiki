@@ -10,10 +10,11 @@
 
 |名称和链接|描述|TASM是否通过|MASM是否通过|
 |---|----|---|--|
-|:star:[asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
-|:star:[ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
+|:star:[hasherezade/asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
+|:star:[WolfDroid/ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
+|:star:[WolfDroid/x86_Chess](https://github.com/WolfDroid/x86_Chess)|国际象棋(编译请看readme)|:heavy_check_mark:||
 |:star:[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:||
-|:star:[Pacman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏|:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/next/CHANGELOG.md#021)||
+|:star:[dpisdaniel/assembly-pacman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏|:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/next/CHANGELOG.md#021)||
 |[snake](https://github.com/bengabay11/snake)|贪吃蛇 上下左右键控制方向 好像是w开始|:heavy_check_mark:||
 |[TASM-8086-Lab-Codes](https://github.com/shb9019/TASM-8086-Lab-Codes)|TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy|:heavy_check_mark:||
 |[dos-virus](https://github.com/johangardhage/dos-virus)|好像是一个病毒，不敢试|  ||

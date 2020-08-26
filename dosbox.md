@@ -12,9 +12,9 @@
 |---|----|---|--|
 |:star:[hasherezade/asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
 |:star:[WolfDroid/ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
-|:star:[WolfDroid/x86_Chess](https://github.com/WolfDroid/x86_Chess)|国际象棋(编译请看readme)|:heavy_check_mark:||
 |:star:[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:||
-|:star:[dpisdaniel/assembly-pacman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏|:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/next/CHANGELOG.md#021)||
+|:star:[dpisdaniel/assembly-pacman](https://github.com/dpisdaniel/assembly-pacman)|汇编语言写的吃豆人小游戏：注2|
+|:star:[WolfDroid/x86_Chess](https://github.com/WolfDroid/x86_Chess)|国际象棋(编译请看readme)|:heavy_check_mark:注2||:heavy_check_mark:[note](https://github.com/xsro/masm-tasm/blob/master/CHANGELOG.md#021)||
 |[snake](https://github.com/bengabay11/snake)|贪吃蛇 上下左右键控制方向 好像是w开始|:heavy_check_mark:||
 |[TASM-8086-Lab-Codes](https://github.com/shb9019/TASM-8086-Lab-Codes)|TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy|:heavy_check_mark:||
 |[dos-virus](https://github.com/johangardhage/dos-virus)|好像是一个病毒，不敢试|  ||
@@ -24,7 +24,8 @@
 |[ziceck/ASM](https://github.com/ziceck/ASM)|简单数学运算、字符处理的几个小程序| :heavy_check_mark: |:heavy_check_mark:|
 |[masm/8086](https://github.com/wangzimei/masm/tree/master/8086)|好像是学王爽汇编的代码（我没看懂）|||
 
-- 注1：CAs-Exam/8086_code标注的是可以用ml.exe（微软后来将masm和link合并了） 编译，按照他的教程很快就完成编译了，不知道为什么使用masm-code编译不了
+- `注1`：CAs-Exam/8086_code标注的是可以用ml.exe（微软后来将masm和link合并了） 编译，按照他的教程很快就完成编译了，不知道为什么使用masm-code编译不了
+- `注2`：吃豆人pacman和国际象棋x86_chess代码分布在多个文件中，如果使用的是VSCode+插件MASM/TASM，请使用`Dosbox here`功能，在打开的Dosbox窗口中输入所需要的指令进行编译运行
 
 我使用的工具如下
 

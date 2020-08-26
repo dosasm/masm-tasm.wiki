@@ -2,8 +2,8 @@
 - [:house:主页](Home)
 - [:computer:有趣的汇编代码](dosbox)
 - [:calendar:常见汇编语言介绍及其历史](history)
-- [:open_file_folder:常见的汇编语言集成环境](Home#常用汇编语言集成环境)
-- BIOS interrupts
+- [一些信息](information)
+- BIOS 中断interrupts
   - [INT 10H](interrupt_en#int-10h)
       - [bit color table](interrupt_en#bit-color-table)
   - [INT 11H](interrupt_en#int-11h)
@@ -13,7 +13,7 @@
   - [INT 16H](interrupt_en#int-16h)
   - [INT 19H](interrupt_en#int-19h)
   - [INT 1AH](interrupt_en#int-1ah)
-- DOS interrupts
+- DOS 中断interrupts
   - [INT 20H](interrupt_en#int-20h)
   - [INT 21H](interrupt_en#int-21h)
   - [INT 33H](interrupt_en#int-33h)

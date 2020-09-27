@@ -1,9 +1,11 @@
 # 参考资料
 
-## VSCode汇编插件
+## VSCode汇编插件及仓库地址
 
 1. [Woodykaixa/masm-code](https://github.com/Woodykaixa/masm-code)
 2. [9176324/bltg-team.masm](https://github.com/9176324/bltg-team.masm)
+3. [x86_64-assembly-vscode](https://github.com/13xforever/x86_64-assembly-vscode)
+4. [ASM Code Lens](https://github.com/maziac/asm-code-lens)
 
 ## 语法高亮功能
 

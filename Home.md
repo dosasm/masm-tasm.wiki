@@ -1,4 +1,17 @@
-# 本插件的使用方法
+# vscode汇编插件
+
+[![Marketplace Version](https://vsmarketplacebadge.apphb.com/version/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+[![Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+[![downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+[![Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+<!-- [![Build Status](https://travis-ci.org/formulahendry/vscode-code-runner.svg?branch=master)](https://travis-ci.org/formulahendry/vscode-code-runner) -->
+
+在VSCode中调用DOSBox（或msdos-player）来实现简单的x86（MASM/TASM）汇编操作
+
+- 学习微机原理时整理的部分笔记[pages](https://xsro.gitee.io/cltasm/#/)
+- 学习微机时整理的部分汇编代码[cltasm](https://gitee.com/xsro/CLTASM)
+
+## 安装使用方法
 
 - 首先下载VSCode，前往官网直接点击`DOWBLOAD`下载对应版本即可，[VSCode](https://code.visualstudio.com)
 - 下载完成之后可以先安装对应的语言插件，如中文插件，在拓展商店里搜索`chinese`即可找到中文本地化插件
@@ -34,17 +47,18 @@
 
 ### 使用MASM
 
-默认情况下插件使用的是TASM组件来进行汇编操作，如果喜欢MASM的话可以在首选项-->设置 中选择并修改
+默认情况下插件使用的是TASM组件来进行汇编操作，如果喜欢MASM的话可以在`首选项-->设置` 中选择并修改
 
 ### 非windows环境
 
-插件实在windows下编写的，如果不是windows环境，请确保安装了DOSBox，并在终端中可以直接输入`dosbox`打开。这样应该就可以使用本插件了。
+插件在windows下编写的，如果不是windows环境，请确保安装了DOSBox，并在终端中可以直接输入`dosbox`,如果可以打开DOSBox，那么大概率可以使用本插件。Dosbox官网安装链接：[downloads](https://www.dosbox.com/download.php?main=1)
 
 ### 语言语法支持
 
-插件提供一个languageID为assembly，别名为assembly(DOS)汇编语言支持，但是汇编语言种类繁多，前面所说的功能在`masm`,`tasm`,`asm`,`assembly`这些languageID下都能工作
+插件提供一个languageID为assembly，别名为assembly(DOS)汇编语言支持，但是汇编语言种类繁多，目前的设定是在包含ASM后缀的文件下都能激活使用
 
 > assembly(DOS)中提供了一些悬浮提示，跳转，大纲功能，但是这些并不一定在所有汇编语言中都适用，我主要参照是我们的汇编原理书中的DOS汇编完整段定义部分，其中很大一部分代码来源于其他开源项目
+> 假如是空白文件夹再新建ASM文件，可能插件不会激活，重启一下VSCode即可
 
 ## 功能列表
 

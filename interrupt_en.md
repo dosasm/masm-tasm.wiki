@@ -1,6 +1,6 @@
-# INT xxH
+# Table of Interrupts
 
-- [INT xxH](#int-xxh)
+- [Table of Interrupts](#table-of-interrupts)
   - [INT 10H](#int-10h)
     - [00H(10H)](#00h10h)
     - [01H(10H)](#01h10h)
@@ -67,8 +67,9 @@
     - [000AH(33H)](#000ah33h)
     - [0002H(33H)](#0002h33h)
     - [0003H(33H)](#0003h33h)
-<!-- The list of all interrupts that are currently supported by the 8086 assembler emulator.
-These interrupts should be compatible will IBM PC and all generations of x86, original Intel 8086 and AMD compatible microprocessors, however Windows XP may overwrite some of the original interrupts. -->
+<!-- The list of all interrupts that are currently supported by the 8086 assembler emulator.-->
+
+These interrupts should be compatible will IBM PC and all generations of x86, original Intel 8086 and AMD compatible microprocessors, however Windows XP may overwrite some of the original interrupts. 
 
 ## INT 10H
 

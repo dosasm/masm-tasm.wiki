@@ -10,6 +10,7 @@
 
 |名称和链接|描述|TASM是否通过|MASM是否通过|
 |---|----|---|--|
+|[assembly-exercises](https://github.com/Yibo-Li/assembly-exercises) |一些有意思的汇编练习|||
 |:star:[hasherezade/asm16_projects](https://github.com/hasherezade/asm16_projects)|ASCII画图，猜字符，井字棋|:heavy_check_mark:||
 |:star:[WolfDroid/ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano)|弹钢琴|:heavy_check_mark:||
 |:star:[RussiaCube(CSDN)](https://blog.csdn.net/zjbh89757/article/details/53816106)|俄罗斯方块|:heavy_check_mark:||

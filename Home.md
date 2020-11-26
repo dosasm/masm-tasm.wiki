@@ -1,10 +1,16 @@
 # vscode汇编插件
 
 [![Marketplace Version](https://vsmarketplacebadge.apphb.com/version/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-<!-- [![Build Status](https://travis-ci.org/formulahendry/vscode-code-runner.svg?branch=master)](https://travis-ci.org/formulahendry/vscode-code-runner) -->
+[![Marketplace Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+[![Marketplace downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+[![Marketplace Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+
+
+[![GitHub issues](https://img.shields.io/github/issues/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm/issues)
+[![GitHub stars](https://img.shields.io/github/stars/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/xsro/masm-tasm.svg)
+![GitHub repo size](https://img.shields.io/github/repo-size/xsro/masm-tasm.svg)
+
 
 在VSCode中调用DOSBox（或msdos-player）来实现简单的x86（MASM/TASM）汇编操作
 
@@ -52,6 +58,13 @@
 ### 非windows环境
 
 插件在windows下编写的，如果不是windows环境，请确保安装了DOSBox，并在终端中可以直接输入`dosbox`,如果可以打开DOSBox，那么大概率可以使用本插件。Dosbox官网安装链接：[downloads](https://www.dosbox.com/download.php?main=1)
+
+### 插件工作原理
+
+由于DOSBox的文件系统比较弱，所以插件使用的策略是先复制当前文件到插件的安装目录（姑且称为工作文件夹workspace）下并重新命名（目前命名为T.asm），再运行DOSBox等在workspace中进行操作，所以插件生成的所有文件都可以在这个文件夹中找到，并且每次执行操作，插件都会清理workspace保证操作不冲突。
+
+- 程序在这个我本来想尝试改vscode提供的globalstorage中，但是这样改变之后插件在使用msdos player来运行link的时候总是会失败。
+- 这样做有一个问题就是，插件目前无法分析文件的依赖关系，所以只会复制一个文件，如果文件中使用了`include`指令来包含其他的文件，或者需要多模块汇编的时候，插件目前无法得到想要的结果，在 [dosbox here](#代码分布在多个文件中dosbox-here)中插件也提供了一个可能的解决方案。
 
 ### 语言语法支持
 

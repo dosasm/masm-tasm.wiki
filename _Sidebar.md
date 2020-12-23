@@ -7,5 +7,5 @@
 - 参考信息
     1. [x86汇编语言相关](references1)
     2. [运行调试代码相关](references2)
-- 微机笔记[pages](https://xsro.gitee.io/cltasm/#/)
-- 微机代码[cltasm](https://gitee.com/xsro/CLTASM)
+- 微机笔记[pages](https://dosasm.gitee.io/)
+- 微机代码[cltasm](https://gitee.com/dosasm/asmcodes)

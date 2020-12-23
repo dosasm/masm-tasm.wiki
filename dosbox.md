@@ -26,7 +26,7 @@
 |[masm/8086](https://github.com/wangzimei/masm/tree/master/8086)|好像是学王爽汇编的代码（我没看懂）|||
 
 - `注1`：CAs-Exam/8086_code标注的是可以用ml.exe（微软后来将masm和link合并了） 编译，按照他的教程很快就完成编译了，不知道为什么使用masm-code编译不了
-- `注2`：吃豆人pacman和国际象棋x86_chess代码分布在多个文件中，如果使用的是VSCode+插件MASM/TASM，请使用`Dosbox here`功能，在打开的Dosbox窗口中输入所需要的指令进行编译运行。可以参考这个链接[demo](https://github.com/xsro/masm-tasm/blob/master/CHANGELOG.md#021)
+- `注2`：吃豆人pacman和国际象棋x86_chess代码分布在多个文件中，如果使用的是VSCode+插件MASM/TASM，请使用`Dosbox here`功能，在打开的Dosbox窗口中输入所需要的指令进行编译运行。
 
 我使用的工具如下
 

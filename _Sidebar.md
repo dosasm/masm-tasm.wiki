@@ -1,6 +1,6 @@
 
 - [:house:主页](Home)
-- [:computer:有趣的汇编代码](DoSomeViaDosbox)
+- [:computer:有趣的汇编代码](dosbox)
 - [:calendar:常见汇编语言介绍及其历史](HistoryOfx86ASM)
 - [常见汇编命令](ASM_commands)
 - [中断表](interrupt),[list of interrupts](interrupt_en)

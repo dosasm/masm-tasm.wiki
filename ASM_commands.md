@@ -30,3 +30,6 @@ TLINK/v/3 T.OBJ 链接生成.exe文件，加\t生成.com文件
 TD T.EXE        调试
 ```
 
+### MASM debug 命令
+
+[Debug命令详解](https://www.cnblogs.com/tiger2soft/p/5094917.html)

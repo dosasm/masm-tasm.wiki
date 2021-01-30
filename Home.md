@@ -1,16 +1,15 @@
 # vscode汇编插件
 
-[![Marketplace Version](https://vsmarketplacebadge.apphb.com/version/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![Marketplace Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![Marketplace downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-[![Marketplace Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
-
+[![Marketplace Version](https://vsmarketplacebadge.apphb.com/version/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
+[![Marketplace Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
+[![Marketplace downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
+[![Marketplace Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
+[![Build Status](https://dev.azure.com/clcxsr/masm-tasm/_apis/build/status/xsro.masm-tasm?branchName=test)](https://dev.azure.com/clcxsr/masm-tasm/_build/latest?definitionId=1&branchName=test)
 
 [![GitHub issues](https://img.shields.io/github/issues/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm/issues)
 [![GitHub stars](https://img.shields.io/github/stars/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/xsro/masm-tasm.svg)
 ![GitHub repo size](https://img.shields.io/github/repo-size/xsro/masm-tasm.svg)
-
 
 在VSCode中调用DOSBox（或msdos-player）来实现简单的x86（MASM/TASM）汇编操作
 
@@ -28,64 +27,53 @@
 
 ## 编译运行代码
 
-### 代码只包含单个文件
+比如如下的简单Hello Word代码，保存为`test.asm`
 
-- 代码只包含在一个文件中，这种情况推荐使用，右键命令。
-- 这些命令会将当前文件复制到插件的安装路径中，并通过挂载成为DOSBox中的`D:\\T.ASM`文件，这样可以不用避免汇编文件夹被生成的文件污染以及误操作破坏当前文件
+```assembly
+ ;hello world 程序
+ .386
+DATA SEGMENT USE16
+      MESG DB 'hello tasm',0AH,'$'
+DATA ENDS
+CODE SEGMENT USE16
+      ASSUME CS:CODE,DS:DATA
+BEG:  MOV AX,DATA
+      MOV DS, AX
+      MOV CX,8
+LAST: MOV AH,9
+      MOV DX, OFFSET MESG
+      INT 21H
+      LOOP LAST
+      MOV AH,4CH
+      INT 21H;BACK TO DOS
+CODE ENDS
+END  BEG
+```
 
-|功能|中文|描述|
-|---|----|---|
-|Open DOSBox|打开dosbox并配置环境(并挂载)||
-|Run ASM code|运行当前程序(汇编+链接+运行)||
-|Debug ASM code|调试当前程序(汇编+链接+调试)||
+编辑完成之后在编辑器右击即可运行程序。（示例使用jsdos来模拟）。这里我们先使用`打开DOS环境`手动打开模拟器。在里面输入如下命令
 
-### 代码分布在多个文件中`Dosbox here`
+```cmd
+::DOSBox中命令文件不区分大小写
+::汇编ASM源代码生成OBJ文件
+masm test.asm
+::链接OBJ文件为二进制可执行文件
+link test.obj
+::运行生成的文件
+test.exe
+```
 
-有时候源文件会使用诸如`include`的指令来包含其他文件或者库，这时候使用处理单个文件的方法就不能编译通过了。如[dpisdaniel/assembly-pacman](https://github.com/dpisdaniel/assembly-pacman)、[WolfDroid/x86_Chess](https://github.com/WolfDroid/x86_Chess)
-- 这时候可以通过命令面板(command palette,win下使用ctrl+shift+p打开)的`dosbox here`命令来操作代码
-- 这个命令会将当前编辑器的文件所在文件夹挂载到DOSBox的E盘，通过DOSBox中的指令来操作文件（显然，这时候操作的文件就是电脑中的文件，所以需要谨慎处理）
+效果如下，其中`dir`命令为DOSBox自带命令，表示查看当前目录下的文件
 
-### 问题诊断功能
+![open emulator use jsdos](pics/jsdos-openEmu.gif)
 
-程序编译过程中难免会有出错，插件会对编译器产生的信息进行处理，显示到VSCode中，源信息会在输出(output)中显示，处理后的信息会在问题(problems)中显示。同时在文中也会标记出来
+<details>
+<summary>不那么重要的信息</summary>
 
-由于插件目前并不会实时地更新信息，所以有可能会觉得错误信息有些碍眼，可以在命令面板中输入找到`清除MASM/TASM的所有问题信息`来清除本插件输出的**所有**问题信息
+- 由于DOS系统的文件系统有时会不支持现在电脑的文件路径，所以插件有时会对文件进行复制操作，将文件复制挂载到可以操作的文件目录，通常在打开的模拟器中是以T.ASM的形式呈现。也就是说此时的T.ASM文件是编辑器文件的副本。
+- 也可以使用通过设置中的`masmtasm.ASM.emulator`选项，设置使用dosbox（目前来看应该是最稳定的DOS模拟器，很多都是基于它的），通过`masmtasm.ASM.MASMorTASM`可以使用TASM汇编工具
+- [常见汇编命令](ASM_commands.md)
+- [DOSBox自建命令](https://www.dosbox.com/wiki/Commands)，也可以在JSDos中使用
 
-### 使用MASM
+</details>
 
-默认情况下插件使用的是TASM组件来进行汇编操作，如果喜欢MASM的话可以在`首选项-->设置` 中选择并修改
-
-### 非windows环境
-
-插件在windows下编写的，如果不是windows环境，请确保安装了DOSBox，并在终端中可以直接输入`dosbox`,如果可以打开DOSBox，那么大概率可以使用本插件。Dosbox官网安装链接：[downloads](https://www.dosbox.com/download.php?main=1)
-
-### 插件工作原理
-
-由于DOSBox的文件系统比较弱，所以插件使用的策略是先复制当前文件到插件的安装目录（姑且称为工作文件夹workspace）下并重新命名（目前命名为T.asm），再运行DOSBox等在workspace中进行操作，所以插件生成的所有文件都可以在这个文件夹中找到，并且每次执行操作，插件都会清理workspace保证操作不冲突。
-
-- 程序在这个我本来想尝试改vscode提供的globalstorage中，但是这样改变之后插件在使用msdos player来运行link的时候总是会失败。
-- 这样做有一个问题就是，插件目前无法分析文件的依赖关系，所以只会复制一个文件，如果文件中使用了`include`指令来包含其他的文件，或者需要多模块汇编的时候，插件目前无法得到想要的结果，在 [dosbox here](#代码分布在多个文件中dosbox-here)中插件也提供了一个可能的解决方案。
-
-### 语言语法支持
-
-插件提供一个languageID为assembly，别名为assembly(DOS)汇编语言支持，但是汇编语言种类繁多，目前的设定是在包含ASM后缀的文件下都能激活使用
-
-> assembly(DOS)中提供了一些悬浮提示，跳转，大纲功能，但是这些并不一定在所有汇编语言中都适用，我主要参照是我们的汇编原理书中的DOS汇编完整段定义部分，其中很大一部分代码来源于其他开源项目
-> 假如是空白文件夹再新建ASM文件，可能插件不会激活，重启一下VSCode即可
-
-## 功能列表
-
-以下命令可以在打开了汇编文件的编辑器的右键菜单中打开，同时也可以在命令面板中打开
-
-|功能|中文|描述|
-|---|----|---|
-|Open DOSBox|打开dosbox并配置环境(并挂载)||
-|Run ASM code|运行当前程序(汇编+链接+运行)||
-|Debug ASM code|调试当前程序(汇编+链接+调试)||
-
-以下命令可以在命令面板中打开
-
-|功能|中文|描述|
-|---|----|---|
-|Clean all diagnose information generated by MASM/TASM|清除MASM/TASM的所有问题信息||
-|Dosbox here: Open DosBox, Mount the path of the editor files's folder as E:\\ and set the needed environment|打开DOSBox将当前文件所在目录挂载到E盘，并配置相关环境|
+插件还提供了，运行代码和调试代码两个命令，他们可以说就是自动向DOS模拟器中注入命令，这些命令不一定就是想要的，具体参考插件设置页。

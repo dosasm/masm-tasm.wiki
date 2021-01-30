@@ -17,10 +17,7 @@
 
 ### VSCode语言支持资料
 
-1. VSCode docs: 
+1. VSCode docs:
    1. [language-configuration-guide](https://code.visualstudio.com/api/language-extensions/language-configuration-guide)
    2. [syntax-highlight-guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide#scope-inspector)
    3. [macromates.com manual](https://macromates.com/manual/en/language_grammars)
-
-
-

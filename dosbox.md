@@ -38,16 +38,12 @@
 
 - 贪吃蛇<https://github.com/OmegaZhou/Snake_asm>
 
-## 课程学习中的一些代码
-
-### 微机原理与接口技术
-
-
-
 ## dosbox资源站点
 
 - <https://winworldpc.com/>一个旧系统旧软件的博物馆，它还附带一些其他资源站点[目录](https://winworldpc.com/links)
 
 ## Play games玩游戏
 
-[play games](playgame)
+像DOSBox和JSDos这两个软件，他们本身的设计目的就是为了玩DOS下的游戏的，所以当然可以用它来玩游戏了。
+
+- 一些游戏的链接[play games](playgame)

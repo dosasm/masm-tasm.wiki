@@ -1,4 +1,4 @@
-# 使用dosbox玩游戏:video_game:
+# :video_game:使用dosbox玩游戏
 
 ## 相关网站
 

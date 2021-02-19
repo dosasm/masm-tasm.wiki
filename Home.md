@@ -4,7 +4,7 @@
 [![Marketplace Installs](https://vsmarketplacebadge.apphb.com/installs/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
 [![Marketplace downloads](https://vsmarketplacebadge.apphb.com/downloads/xsro.masm-tasm.svg?color=blue)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
 [![Marketplace Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
-[![Build Status](https://dev.azure.com/clcxsr/masm-tasm/_apis/build/status/xsro.masm-tasm?branchName=test)](https://dev.azure.com/clcxsr/masm-tasm/_build/latest?definitionId=1&branchName=test)
+[![Build Status](https://dev.azure.com/clcxsr/masm-tasm/_apis/build/status/xsro.masm-tasm?branchName=next)](https://dev.azure.com/clcxsr/masm-tasm/_build/latest?definitionId=1&branchName=next)
 
 [![GitHub issues](https://img.shields.io/github/issues/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm/issues)
 [![GitHub stars](https://img.shields.io/github/stars/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm)
@@ -14,7 +14,7 @@
 在VSCode中调用DOSBox（或msdos-player）来实现简单的x86（MASM/TASM）汇编操作
 
 - 学习微机原理时整理的部分笔记[pages](https://xsro.gitee.io/cltasm/#/)
-- 学习微机时整理的部分汇编代码[cltasm](https://gitee.com/xsro/CLTASM)
+- 学习微机时整理的部分汇编代码[cltasm](https://gitee.com/dosasm/CLTASM)
 
 ## 安装使用方法
 

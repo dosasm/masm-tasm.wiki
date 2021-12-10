@@ -6,5 +6,4 @@
 - [中断表](Interrupt-list),[list of interrupts](Interrupt-list-en)
 - [参考信息](references)
 - [插件工作细节](extension)
-- 微机笔记[pages](https://dosasm.gitee.io/)
-- 微机代码[cltasm](https://gitee.com/dosasm/CLTASM)
+- 文档[pages](https://dosasm.github.io/docs/)

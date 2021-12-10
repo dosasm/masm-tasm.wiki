@@ -6,4 +6,4 @@
 - [中断表](Interrupt-list),[list of interrupts](Interrupt-list-en)
 - [参考信息](references)
 - [插件工作细节](extension)
-- 文档[pages](https://dosasm.github.io/docs/)
+- 文档[pages](https://dosasm.github.io/docs/intro)

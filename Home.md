@@ -6,6 +6,7 @@
 [![Marketplace Rating](https://vsmarketplacebadge.apphb.com/rating/xsro.masm-tasm.svg)](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm)
 [![Build Status](https://dev.azure.com/clcxsr/masm-tasm/_apis/build/status/xsro.masm-tasm?branchName=next)](https://dev.azure.com/clcxsr/masm-tasm/_build/latest?definitionId=1&branchName=next)
 
+![](https://img.shields.io/tokei/lines/github/dosasm/masm-tasm)
 [![GitHub issues](https://img.shields.io/github/issues/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm/issues)
 [![GitHub stars](https://img.shields.io/github/stars/xsro/masm-tasm.svg)](https://github.com/xsro/masm-tasm)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/xsro/masm-tasm.svg)
